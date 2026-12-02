@@ -1,0 +1,5 @@
+city,valid_orders,late_orders,late_rate_pct,avg_delivery_time,median_delivery_time,avg_promised_eta,avg_delay,avg_prep_time
+Islamabad,30781,7201,23.39,32.76,31.7,37.87,-5.11,16.14
+Karachi,67715,14817,21.88,33.99,32.9,39.5,-5.51,16.36
+Lahore,61934,13875,22.4,36.58,35.1,42.27,-5.69,15.42
+Peshawar,17067,3980,23.32,32.07,31.1,37.06,-5.0,16.47

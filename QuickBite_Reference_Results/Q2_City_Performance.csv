@@ -1,0 +1,5 @@
+city,total_orders,total_order_value,avg_order_value,median_order_value,cancelled_orders,avg_rating,cancellation_rate_pct,delivered_orders,late_orders,late_rate_pct
+Islamabad,32127,90182554.0,2807.06,2427.0,1233,4.44,3.84,30781,7201,23.39
+Karachi,70645,204264504.0,2891.46,2512.0,2647,4.02,3.75,67715,14817,21.88
+Lahore,64572,201333293.0,3117.97,2681.0,2399,3.69,3.72,61934,13875,22.4
+Peshawar,17804,45651101.0,2564.09,2221.5,660,4.07,3.71,17067,3980,23.32
